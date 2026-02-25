@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="global.css">
+</head>
+<body class="p-4">
+    <main class="bg-slate-400 rounded-md shadow-lg">
+
+        <form class="border rounded-md flex flex-col justify-center gap-4 p-4">
+            <h2 class="flex justify-center text-xl">Login Page</h2>
+            <div class="flex flex-col justify-center items-center">
+                <label for="role" class="text-xs">Roles:</label>
+                <select name="role" id="role" class="rounded-md">
+                    <option value="default" selected>--Choose--</option>
+                    <option value="nurse">Nurse</option>
+                    <option value="admin">Admin</option>
+                    <option value="admin">User</option>
+                </select>
+            </div>
+            <div class="flex flex-col justify-center items-center gap-5">
+                <div id="id">
+                    <label for="id" class="text-xs gap-3">Practitioner ID field: </label>
+                    <input type="text"  placeholder="1234-567" class="rounded-md">
+                </div>
+                <div ID="password">
+                    <label for="password" class="text-xs">Password: </label>
+                    <input type="password" required class="rounded-md">
+    
+                </div>
+            </div>
+            <div class="border rounded-md flex justify-center items-center m-auto p-1 text-xs hover:bg-[#A19A99]">
+                <button type="submit">Login</button>
+            </div>
+    
+    
+    
+    
+        </form>
+    </main>
+    <script>
+
+    const user_pass = document.getElementById("password");
+
+    user_pass.addEventListener("input", function () {
+
+        let feed_back;
+
+        console.log(user_pass.value);
+
+        const pass_len = user_pass.value.length;
+
+        if (pass_len >= 8) {
+
+            const hasUpper = /[A-Z]/.test(user_pass.value);
+            const hasLower = /[a-z]/.test(user_pass.value);
+            const hasDigit = /[0-9]/.test(user_pass.value);
+
+            if (hasUpper && hasLower && hasDigit) {
+                feed_back = "Strong";
+            } else {
+                feed_back = "Medium";
+            }
+
+        } else {
+
+            feed_back = "Weak";
+
+        }
+
+        console.log(feed_back);
+
+        user_pass.title = feed_back;
+
+    });
+
+    </script>
+    
+</body>
+</html>

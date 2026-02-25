@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin page</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="global.css">
+</head>
+<body>
+    <header>
+        <div >
+            <p class="ml-50 flex justify-center">Welcome to the Nurse Page</p>
+        </div>
+        <div class="fixed left-0 top-0 h-screen w-50 p-6 flex flex-col gap-4 shadow-lg">
+    
+            <div class=" p-3">
+                <p class="text-slate-700">Patient Alert</p>
+            </div>
+            
+            <div class="p-3">
+                <p class="text-slate-700">Bed Availability</p>
+            </div>
+            
+            <div class="p-3">
+                <p class="text-slate-700">Medicine Order</p>
+            </div>
+            
+            <div class="p-3">
+                <p class="text-slate-700">Database Status</p>
+            </div>
+            <div class="p-3">
+                <p class="text-slate-700">Staff List</p>
+            </div>
+
+        </div>
+    </header>
+    <section>
+        <div class="ml-50 card-grid flex flex-col justify-center items-center">
+            <div class="card flex flex-col justify-center items-center">
+                <h3>Patient Alerts</h3>
+                <div class="border p-5">
+                    <div>
+                        <p>Patients: 199</p>
+                        
+                    </div>
+                    <div>
+                        <p>Status: Urgent</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card flex flex-col justify-center items-center"">
+                <h3>Bed Availability</h3>
+                <div class="border p-5">
+                    <div>
+                       <p>Room 5</p>
+                    </div>
+                    <div>
+                        <p>Bed Available: 7</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card flex flex-col justify-center items-center"">
+                <h3>Medicine Orders</h3>
+                <div class="border p-5">
+                    <div>
+                        <p>Paracetamol</p>
+                    </div>
+                    <div>
+                        <p>Amount: 500g</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card flex flex-col justify-center items-center"">
+                <h3>Database Status</h3>
+                <div class="border p-5">
+                    <div>
+                        <p>Last Backup: 04/22/2007</p>
+                    </div>
+                    <div>
+                        <p>Status: Active</p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="card flex flex-col justify-center items-center"">
+                <h3>Staff List</h3>
+                <div class="border p-5">
+                    <div>
+                        <p>Staff ID: 000112</p>
+                    </div>
+                    <div>
+                        <p>Status: Active</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+    // (function() {
+    //     const user = JSON.parse(localStorage.getItem('currentUser'));
+        
+    //     if (!user || user.role !== 'admin') {
+    //         window.location.href = '/error.html';
+    //     }
+    // })();
+</script>
+    
+</body>
+</html>
